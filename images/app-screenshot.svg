@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760">
+  <rect width="1200" height="760" fill="#ffffff"/>
+  <rect width="1200" height="54" fill="#0e1117"/>
+  <circle cx="34" cy="27" r="7" fill="#ff4b4b"/><circle cx="58" cy="27" r="7" fill="#faca2b"/><circle cx="82" cy="27" r="7" fill="#21c354"/>
+  <rect x="120" y="14" width="520" height="26" rx="13" fill="#262730"/>
+  <text x="140" y="32" font-family="Arial" font-size="14" fill="#fafafa">localhost:8501</text>
+  <text x="90" y="122" font-family="Arial" font-size="42" font-weight="bold" fill="#0e1117">💼 Fake Job Offer Detector</text>
+  <text x="90" y="156" font-family="Arial" font-size="19" fill="#31333f">Paste a job offer message — genuine or fake?</text>
+  <rect x="90" y="178" width="1020" height="46" rx="8" fill="#fff3cd"/>
+  <text x="114" y="207" font-family="Arial" font-size="16" fill="#664d03">Never pay a registration fee for a job. Verify the company on its official website.</text>
+  <g font-family="Arial" font-size="16" fill="#31333f">
+    <rect x="90" y="244" width="240" height="42" rx="8" fill="#f0f2f6"/><text x="112" y="271">Load genuine example</text>
+    <rect x="350" y="244" width="220" height="42" rx="8" fill="#f0f2f6"/><text x="372" y="271">Load scam example</text>
+    <text x="90" y="330" font-weight="bold" fill="#0e1117">Job offer message</text>
+    <rect x="90" y="344" width="1020" height="120" rx="8" fill="#f0f2f6"/>
+    <text x="112" y="376">URGENT HIRING!! Work from home data entry job. Earn Rs 5,000 per day</text>
+    <text x="112" y="402">with just a mobile phone. No experience needed, no interview. Limited</text>
+    <text x="112" y="428">seats only! Pay registration fee of Rs 499 through UPI to confirm...</text>
+    <rect x="90" y="484" width="220" height="46" rx="8" fill="#ff4b4b"/>
+    <text x="122" y="513" fill="#ffffff" font-weight="bold">Check this offer</text>
+    <rect x="90" y="552" width="1020" height="52" rx="8" fill="#fde8e8"/>
+    <text x="114" y="585" fill="#7a1f1f" font-weight="bold">🚨 Prediction: Fake — High risk - likely fake</text>
+    <text x="90" y="646" font-weight="bold" fill="#0e1117">Fake probability: 97%</text>
+    <rect x="90" y="660" width="1020" height="12" rx="6" fill="#e6e9f0"/>
+    <rect x="90" y="660" width="989" height="12" rx="6" fill="#ff4b4b"/>
+    <text x="90" y="712" font-weight="bold" fill="#0e1117">Warning signs found</text>
+    <text x="90" y="740">- Asks you to pay a fee / deposit · Urgent language · No interview · WhatsApp contact</text>
+  </g>
+</svg>
